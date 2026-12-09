@@ -1,6 +1,6 @@
 # Commerce stack
 
-**Problem.** A storefront scenario needed payments and marketplace feeds; other scenarios needed CRM and POS.
+**Problem.** A client storefront needed payments and marketplace feeds; other businesses needed a CRM and a POS.
 
 **What I built.**
 

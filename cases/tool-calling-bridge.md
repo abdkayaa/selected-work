@@ -10,7 +10,7 @@
 - A converter from tool definitions to a compact prompt menu.
 - A streaming parser that extracts `<tool_call>` blocks from the response.
 - A tool loop: execute, append the result, continue until `stop`.
-- 37 unit tests and a live Read/Write/Bash loop that wrote real files.
+- A live Read/Write/Bash loop that wrote real files.
 
 ```mermaid
 sequenceDiagram
