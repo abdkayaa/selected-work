@@ -2,7 +2,7 @@
 
 **Problem.** A retail page changed price and availability during drops. Manual refresh was too slow, and the rendered page was a noisy source of truth.
 
-**Constraints.** The useful data sat behind a signed-in session and bot mitigation; there was no documented API.
+**Constraints.** The useful data sat behind a signed-in session and client-side checks; there was no documented API.
 
 **What I built.**
 
